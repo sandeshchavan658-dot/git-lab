@@ -1,2 +1,3 @@
 hello Git
 welcome to git
+hello buddy 
